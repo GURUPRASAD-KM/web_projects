@@ -1,0 +1,803 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agriculture Products</title>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      width: 100%;
+      overflow-x: hidden;
+      background-color: #f8f8f8;
+    }
+
+    /* ===================== Navigation Bar ===================== */
+    .navigationbar {
+      height: 8vh;
+      width: 100%;
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      background-color: green;
+      color: white;
+    }
+
+    .navigationbar ul {
+      display: flex;
+      align-items: center;
+      gap: 30px;
+      list-style-type: none;
+    }
+
+    .navigationbar li {
+      cursor: pointer;
+      font-size: 18px;
+      font-weight: bold;
+    }
+
+    .navigationbar li:hover {
+      text-decoration: underline;
+    }
+
+    /* ===================== Second Navbar ===================== */
+    .secondnav {
+      height: 8vh;
+      width: 100%;
+      background-color: brown;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 40px;
+      list-style-type: none;
+      color: white;
+      font-size: 18px;
+    }
+
+    .secondnav li {
+      cursor: pointer;
+      transition: color 0.3s;
+    }
+
+    .secondnav li:hover {
+      color: yellow;
+    }
+
+    /* ===================== First Image Section ===================== */
+    .Firstamge {
+      width: 100%;
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      flex-wrap: wrap;
+      margin-top: 2%;
+      gap: 2%;
+    }
+
+    .farmer img {
+      height: 70vh;
+      width: 45vw;
+      border-radius: 10px;
+      object-fit: cover;
+    }
+
+    .fiveimages {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      width: 45vw;
+    }
+    .farmer img:hover{
+      transform: scale(1.04);
+    }
+
+    .five1 {
+      display: flex;
+      align-items: center;
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+      transition: transform 0.3s;
+      cursor: pointer;
+    }
+
+    .five1:hover {
+      transform: scale(1.02);
+    }
+
+    .five1 img {
+      height: 90px;
+      width: 120px;
+      border-radius: 10px;
+      object-fit: cover;
+      margin-right: 20px;
+    }
+
+    .five1 article {
+      font-weight: bold;
+      font-size: 18px;
+      color: #333;
+    }
+
+    /* ===================== Commercial Products ===================== */
+    h1 {
+      text-align: center;
+      margin-top: 3%;
+      color: brown;
+      letter-spacing: 1px;
+    }
+
+    .c555 {
+      width: 90%;
+      margin: 2% auto;
+      display: flex;
+      justify-content: space-around;
+      flex-wrap: wrap;
+      gap: 30px;
+    }
+
+    .c555 ul {
+      list-style-type: none;
+      text-align: center;
+    }
+
+    .c555 img {
+      height: 200px;
+      width: 200px;
+      border-radius: 15px;
+      object-fit: cover;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+      transition: transform 0.3s;
+    }
+
+    .c555 img:hover {
+      transform: scale(1.05);
+    }
+
+    .c555 li {
+      margin-top: 10px;
+    }
+
+    .buy-btn {
+      padding: 8px 20px;
+      background-color: green;
+      color: white;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .buy-btn:hover {
+      background-color: darkgreen;
+    }
+
+    /* ===================== Dairy Products ================================== */
+    .dd1 {
+      /* width: 95%; */
+      margin: 3% auto;
+      /* background-color: #fff; */
+      /* border-radius: 10px; */
+      padding: 2%;
+      /* box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2); */
+    }
+    
+
+    .ddd {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+    }
+
+    .ddd1 {
+      list-style-type: none;
+      text-align: center;
+      background: #fafafa;
+      border-radius: 15px;
+      padding: 10px;
+      width: 220px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+      transition: transform 0.3s;
+    }
+
+    .ddd1:hover {
+      transform: scale(1.03);
+    }
+
+    .ddd1 img {
+      width: 100%;
+      height: 180px;
+      border-radius: 10px;
+      object-fit: cover;
+    }
+
+    .ddd1 li {
+      margin-top: 8px;
+    }
+
+    /* *==================electric products==============================* */
+
+
+    .EE{
+      /* width: 95%; */
+      margin: 3% auto;
+      /* background-color: #fff; */
+      /* border-radius: 10px; */
+      padding: 2%;
+      /* box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2); */
+    }
+
+    .E1{
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+    }
+
+    .E11{
+      list-style-type: none;
+      text-align: center;
+      background: #fafafa;
+      border-radius: 15px;
+      padding: 10px;
+      width: 220px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+      transition: transform 0.3s;
+    }
+    .E11:hover{
+      transform: scale(1.03);
+    }
+    .E11 img{
+      width: 100%;
+      height: 180px;
+      border-radius: 10px;
+      object-fit: cover;
+    }
+    .E11 li {
+      margin-top: 8px;
+    }
+
+
+/* ================================PESTICEDIES======================================== */
+.p1{
+  /* width: 95%; */
+      margin: 3% auto;
+      /* background-color: #fff; */
+      /* border-radius: 10px; */
+      padding: 2%;
+      /* box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2); */
+}
+.p2{
+  display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+}
+.pp{
+  list-style-type: none;
+      text-align: center;
+      background: #fafafa;
+      border-radius: 15px;
+      padding: 10px;
+      width: 220px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+      transition: transform 0.3s;
+}
+.pp img{
+      width: 100%;
+      height: 180px;
+      border-radius: 10px;
+      object-fit: cover;
+}
+.pp:hover{
+  transform: scale(1.o3);
+}
+.pp li{
+  margin-top: 8px;
+}
+
+
+
+
+
+
+
+
+/* ____________________________________FERLIZERS---------------------------------------- */
+
+
+.f1{
+  /* width: 95%; */
+      margin: 3% auto;
+      /* background-color: #fff; */
+      /* border-radius: 10px; */
+      padding: 2%;
+      /* box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2); */
+}
+.f2{
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      
+      gap: 30px;
+}
+.ff{
+  list-style-type: none;
+      text-align: center;
+      background: #fafafa;
+      border-radius: 15px;
+      padding: 10px;
+      width: 220px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+      transition: transform 0.3s;
+}
+    
+.ff img{
+      width: 100%;
+      height: 180px;
+      border-radius: 10px;
+      object-fit: cover;
+}
+.ff:hover{
+  transform: scale(1.03);
+}
+.ff li{
+  margin-top: 8px;
+}
+
+
+
+
+
+/* =============================buy button======================== */
+
+.buy-btn button{
+  width: 50%;
+  background-color: green;
+  border: 0px solid green ;
+}
+
+/* =============================buy button======================== */
+
+
+.twos{
+  height: 10vh;
+  width: 100vw;
+  border: 1px solid rgb(157, 81, 81);
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  gap: 35vw;
+  font-size: large;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.twos:hover{
+  color: green;
+  text-decoration: underline cornflowerblue;
+}
+
+
+
+
+/* ==========================foterpart Starts from years==================================================== */
+.ccc  {
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      flex-wrap: wrap;
+      background-color: #f1f1f1;
+      padding: 30px 0;
+      gap: 20px;
+    }
+
+    .cc {
+      background-color: #f2f2f2;
+      width: 22%;
+      min-width: 250px;
+      height: 180px;
+      border-radius: 10px;
+      text-align: center;
+      padding: 20px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+      transition: 0.3s ease;
+    }
+
+    .cc:hover {
+      background-color: #fff;
+      transform: translateY(-5px);
+    }
+
+    .cc i {
+      color: #d32f2f;
+      font-size: 36px;
+      margin-bottom: 15px;
+    }
+
+    .cc h4 {
+      font-size: 18px;
+      margin-bottom: 8px;
+      color: #000;
+    }
+
+    .cc p {
+      font-size: 14px;
+      color: #333;
+      line-height: 1.4;
+    }
+
+
+
+    #h11 h1{
+      height: 5vh;
+      width: 100vw;
+      border: 1px #b0a0a0 solid ;
+      font-size: large;
+      color: rgb(51, 176, 51);
+      background-color:  #9d2828 ;
+      align-items: center;
+
+    }
+
+
+
+
+
+    @media (max-width: 900px) {
+      footer {
+        flex-direction: column;
+      }
+      .cc {
+        width: 80%;
+      }
+    }
+
+
+
+
+    /* ===================== Responsive ===================== */
+    @media (max-width: 768px) {
+      .Firstamge {
+        flex-direction: column;
+      }
+      .farmer img, .fiveimages {
+        width: 90%;
+      }
+      .secondnav {
+        flex-wrap: wrap;
+        gap: 15px;
+        font-size: 16px;
+      }
+      .c555 img, .ddd1 img,.E11 img,.ff img,.pp img {
+        width: 150px;
+        height: 150px;
+      }
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- ===================== NAVIGATION BAR ===================== -->
+  <div class="navigationbar">
+    <ul>
+      <li>Log</li>
+      <li>Home</li>
+    </ul>
+
+    <ul><h1 style="color: yellow;font-size: 40px;">Agri Store</h1></ul>
+
+    <ul>
+      <li>User</li>
+      <li>Sign In</li>
+      <li>Cart</li>
+    </ul>
+  </div>
+
+  <!-- ===================== SECOND NAVBAR ===================== -->
+  <ol class="secondnav">
+    <li>Commercial Products</li>
+    <li>Dairy Products</li>
+    <li>Horticulture</li>
+    <li>Fertilizers</li>
+    <li>Pesticides</li>
+  </ol>
+
+  <!-- ===================== FIRST IMAGE SECTION ===================== -->
+  <div class="Firstamge">
+    <div class="farmer">
+      <img src="https://cdn.pixabay.com/photo/2016/11/14/03/50/farmer-1822530_1280.jpg" alt="Farmer">
+    </div>
+
+    <div class="fiveimages">
+      <div class="five1">
+        <a href="./comercial1.html"></a>
+          <img src="https://cdn.pixabay.com/photo/2023/10/27/19/48/food-8346107_1280.jpg" alt="">
+          <article>Commercial Products</article>
+      </div>
+      <div class="five1">
+        <img src="https://cdn.pixabay.com/photo/2017/07/05/15/41/milk-2474993_1280.jpg" alt="">
+        <article>DAIRY PRODUCTS</article>
+      </div>
+      <div class="five1">
+        <img src="https://cdn.pixabay.com/photo/2018/11/09/09/37/uav-3804128_1280.jpg" alt="">
+        <article>DRONES</article>
+      </div>
+      <div class="five1">
+        <img src="https://tse1.mm.bing.net/th/id/OIP.8OCZRSi9THBmXA4ZLNrYCQHaE8" alt="">
+        <article>PESTICIDES</article>
+      </div>
+      <div class="five1">
+        <img src="https://www.fertilizerseurope.com/wp-content/uploads/2019/08/iStock-606230424-1024x643.jpg" alt="">
+        <article>FERTILIZERS</article>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== COMMERCIAL PRODUCTS ===================== -->
+  <h1>COMMERCIAL PRODUCTS</h1>
+  <div class="c555">
+    <ul>
+      <li><img src="https://cdn.pixabay.com/photo/2017/09/23/18/54/cayenne-peppers-2779828_1280.jpg" alt="Chili"></li>
+      <li>Chili</li>
+      <li><button class="buy-btn">Buy Now</button></li>
+    </ul>
+
+    <ul>
+      <li><img src="https://cdn.pixabay.com/photo/2016/06/25/20/02/coffee-1479519_1280.jpg" alt="Coffee"></li>
+      <li>Coffee Seeds</li>
+      <li><button class="buy-btn">Buy Now</button></li>
+    </ul>
+
+    <ul>
+      <li><img src="https://cdn.pixabay.com/photo/2016/09/23/20/36/corn-1690387_1280.jpg" alt="Corn"></li>
+      <li>Corn</li>
+      <li><button class="buy-btn">Buy Now</button></li>
+    </ul>
+
+    <ul>
+      <li><img src="https://cdn.pixabay.com/photo/2020/07/13/19/04/cotton-5401745_1280.jpg" alt="Cotton"></li>
+      <li>Cotton</li>
+      <li><button class="buy-btn">Buy Now</button></li>
+    </ul>
+
+    <ul>
+      <li><img src="https://cdn.pixabay.com/photo/2014/07/11/14/46/spices-389914_1280.jpg" alt="Cardamom"></li>
+      <li>Cardamom</li>
+      <li><button class="buy-btn">Buy Now</button></li>
+    </ul>
+  </div>
+
+  <!-- ===================== DAIRY PRODUCTS ===================== -->
+  <div class="dd1">
+    <h1>DAIRY PRODUCTS</h1>
+    <nav class="ddd">
+      <ul class="ddd1">
+        <li><img src="https://cdn.pixabay.com/photo/2016/09/15/13/01/egg-1671574_1280.jpg" alt="Egg"></li>
+        <li>Egg</li>
+        <li><button class="buy-btn">Buy Now</button></li>
+      </ul>
+
+      <ul class="ddd1">
+        <li><img src="https://cdn.pixabay.com/photo/2024/07/01/04/15/ai-generated-8864288_1280.png" alt="Butter Ghee"></li>
+        <li>Butter Ghee</li>
+        <li><button class="buy-btn">Buy Now</button></li>
+      </ul>
+
+      <ul class="ddd1">
+        <li><img src="https://cdn.pixabay.com/photo/2019/08/22/04/56/cheese-4422507_1280.jpg" alt="Paneer"></li>
+        <li>Paneer</li>
+        <li><button class="buy-btn">Buy Now</button></li>
+      </ul>
+
+      <ul class="ddd1">
+        <li><img src="https://cdn.pixabay.com/photo/2018/04/23/18/04/cheese-3345067_1280.jpg" alt="Cheese"></li>
+        <li>Cheese</li>
+        <li><button class="buy-btn">Buy Now</button></li>
+      </ul>
+
+      <ul class="ddd1">
+        <li><img src="https://cdn.pixabay.com/photo/2018/02/25/07/15/food-3179853_1280.jpg" alt="Butter"></li>
+        <li>Butter</li>
+        <li><button class="buy-btn">Buy Now</button></li>
+      </ul>
+    </nav>
+  </div>
+
+
+<!-- ===================== Electricles Product ================== -->
+
+
+
+<div class="EE">
+  <h1>Electricles PRODUCTS</h1>
+
+  <nav class="E1">
+    <ul class="E11">
+      <li><img src="https://cdn.pixabay.com/photo/2017/09/10/02/56/technology-2734236_1280.jpg" alt=""></li>
+      <li>DRONE SPRAY</li>
+      <li class="buy-btn"><button>Buy Now</button></li>
+    </ul>
+
+    <ul class="E11">
+      <li><img src="https://cdn.pixabay.com/photo/2021/09/04/13/43/tractor-6597856_1280.jpg" alt=""></li>
+      <li>Mini Tractor</li>
+      <li class="buy-btn"><button>Buy Now</button></li>
+    </ul>
+
+    <ul class="E11">
+      <li><img src="https://tse2.mm.bing.net/th/id/OIP.Dqbi6u3QN97IxiUB6auRcwHaIq?pid=Api&P=0&h=180" alt=""></li>
+      <li>Sprayer</li>
+      <li class="buy-btn"><button>Buy Now</button></li>
+    </ul>
+
+    <ul class="E11">
+       <li><img src="https://tse1.mm.bing.net/th/id/OIP.75yRBC1CZGduRt9tzgw0wQHaKM?pid=Api&P=0&h=180" alt=""></li>
+       <li>Electrcle SPRAY</li>
+       <li class="buy-btn"><button>Buy Now</button></li>
+    </ul>
+
+    <ul class="E11">
+      <li><img src="https://agriculturepost.com/wp-content/uploads/2022/05/4-ways-to-make-agritech-platforms-user-friendly-for-farmers-700x400.jpg" alt=""></li>
+      <li>Smart Agri</li>
+      <li class="buy-btn"><button>Buy Now</button></li>
+    </ul>
+
+
+  </nav>
+</div>
+
+
+
+
+<!-- 111111====pesticides=====1111111 -->
+
+
+<div class="p1">
+  <h1>PESTICIDES PRODUCTS</h1>
+  <div class="p2">
+
+    <ul class="pp">
+      <li><img src="https://timesofagriculture.in/wp-content/uploads/2024/01/65d100.jpg" alt=""></li>
+      <li>Botanical Pesticides</li>
+      <li class="buy-btn"><button>Buy Now</button></li>
+    </ul>
+
+    <ul class="pp">
+      <li><img src="https://tse3.mm.bing.net/th/id/OIP.7tIHkN7lsooSpUVlD8qQcwHaDt?pid=Api&P=0&h=180" alt=""></li>
+      <li>Microbial Pesticides</li>
+      <li class="buy-btn"><button>Buy Now</button></li>
+    </ul>
+
+    <ul class="pp">
+      <li><img src="https://www.syngenta.co.in/sites/g/files/kgtney376/files/styles/main_media_small/public/media/image/2022/06/28/new_banner_all_products_herbicides_65881.png?itok=5BZgs9TG" alt=""></li>
+      <li>Mineral-based Pesticides </li>
+      <li class="buy-btn"><button>Buy Now</button></li>
+    </ul>
+
+    <ul class="pp">
+      <li><img src="https://5.imimg.com/data5/SELLER/Default/2023/4/303754564/MX/HZ/VW/181312181/agricultural-insecticides-1000x1000.jpeg" alt=""></li>
+      <li>Animal-derived Pesticide</li>
+      <li class="buy-btn"><button>Buy Now</button></li>
+    </ul>
+
+    <ul class="pp">
+      <li><img src="https://tse4.mm.bing.net/th/id/OIP.doknBU6U26ocu87fb5I7vQHaGq?pid=Api&P=0&h=180" alt=""></li>
+      <li>Homemade Pesticides</li>
+      <li class="buy-btn"><button>Buy Now</button></li>
+    </ul>
+
+  </div>
+</div>
+
+
+
+<!-- **=========================FErtilizers============================** -->
+
+
+<div class="f1">
+  <h1>FERTILIZERS PRODUCTS</h1>
+  <div class="f2">
+
+    <ul class="ff">
+      <li><img src="https://m.media-amazon.com/images/I/618a5pqjQmL._SL1233_.jpg" alt=""></li>
+      <li>UREA FERTLIZER</li>
+      <li class="buy-btn"><button>Buy Now</button></li>
+    </ul>
+
+    <ul class="ff">
+      <li><img src="https://m.media-amazon.com/images/I/51G170BoLWL.jpg" alt=""></li>
+      <li>phosphate</li>
+      <li class="buy-btn"><button>Buy Now</button></li>
+    </ul>
+
+    <ul class="ff">
+      <li><img src="https://risso-chemical.com/wp-content/uploads/2025/01/Understanding-NPK-Ratio.jpg" alt=""></li>
+      <li>NPK</li>
+      <li class="buy-btn"><button>Buy Now</button></li>
+    </ul>
+
+    <ul class="ff">
+      <li><img src="https://m.media-amazon.com/images/I/61Eawm7rKEL._SL500_.jpg" alt=""></li>
+      <li>Potassium</li>
+      <li class="buy-btn"><button>Buy Now</button></li>
+    </ul>
+
+    <ul class="ff">
+      <li><img src="https://tse1.mm.bing.net/th/id/OIP.wVUWbaz2zQL5D6U4NYXc1gHaHR?pid=Api&P=0&h=180" alt=""></li>
+      <li>Micronutrient</li>
+      <li class="buy-btn"><button>Buy Now</button></li>
+    </ul>
+
+  </div>
+</div>
+
+
+<footer>
+  <nav class="twos">
+    <ul>Stay up to date with the latest news from AGRI STORE</ul>
+    <ul>Sign up</ul>
+</nav>
+</footer>
+
+
+
+
+<!-- +==========================footer starts from ears++=========================== -->
+
+<footer class="ccc">
+    <div class="cc">
+      <i class="fa-regular fa-thumbs-up"></i>
+      <h4>100% Official Merchandise</h4>
+      <p>Show your pride in this field <br>be pride</p>
+    </div>
+
+    <div class="cc">
+      <i class="fa-solid fa-shield-halved"></i>
+      <h4>Safe & Secure Checkout</h4>
+      <p>We accept all major payment methods</p>
+    </div>
+
+    <div class="cc">
+      <i class="fa-solid fa-truck-fast"></i>
+      <h4>Worldwide Delivery</h4>
+      <p>Tracked, Safe & Fast</p>
+    </div>
+
+    <div class="cc">
+      <i class="fa-solid fa-envelope"></i>
+      <h4>Save 10% Instantly*</h4>
+      <p>When you join our mailing list</p>
+    </div>
+  </footer>
+
+  
+
+
+
+  <h1 id="h11">"Promoting sustainable agriculture and farmer-friendly practices."</h1>
+
+
+
+
+
+
+
+
+  
+
+</body>
+</html>
+
+
+
+

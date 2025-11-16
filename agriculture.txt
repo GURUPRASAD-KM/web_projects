@@ -1,0 +1,346 @@
+1. Nitrogen (N) fertilizers
+
+Urea (CO(NH₂)₂)
+
+Ammonium sulfate (NH₄)₂SO₄
+
+Ammonium nitrate (NH₄NO₃)
+
+Calcium ammonium nitrate (CAN)
+
+2. Phosphorus (P) fertilizers
+
+Single superphosphate (SSP)
+
+Triple superphosphate (TSP)
+
+Diammonium phosphate (DAP)
+
+Monoammonium phosphate (MAP)
+
+3. Potassium (K) fertilizers
+
+Muriate of potash (Potassium chloride, KCl)
+
+Potassium sulfate (K₂SO₄)
+
+Potassium nitrate (KNO₃)
+
+4. Compound / NPK fertilizers
+
+10:26:26 (N:P:K)
+
+17:17:17 (N:P:K)
+
+20:20:0 (N:P:K)
+
+28:28:0 (N:P:K)
+
+5. Micronutrient fertilizers
+
+Zinc sulfate (ZnSO₄)
+
+Borax (Sodium borate, source of Boron)
+
+Ferrous sulfate (FeSO₄)
+
+Copper sulfate (CuSO₄)
+
+Manganese sulfate (MnSO₄)
+
+
+
+
+
+
+🌾 Land-based Agriculture Categories
+1. Arable Farming
+
+Growing crops that need tilling/ploughing.
+
+Example: rice, wheat, maize, pulses.
+
+2. Horticulture (on land)
+
+Fruits, vegetables, flowers, and plantation crops.
+
+Example: mango orchards, banana fields, tea plantations.
+
+3. Pastoral / Grazing Land
+
+Land used for livestock grazing and fodder.
+
+Example: grasslands for cattle, goats, and sheep.
+
+4. Agroforestry Land
+
+Combination of trees + crops on the same land.
+
+Example: coconut + intercrops, eucalyptus + fodder.
+
+5. Cash Crop Land
+
+Land mainly for commercial crops.
+
+Example: cotton, sugarcane, tobacco, jute.
+
+6. Mixed Farming Land
+
+Land used for both crops and livestock together.
+
+Example: wheat + dairy cattle on the same farm.
+
+7. Plantation Land
+
+Large-scale, single-crop farming.
+
+Example: tea, coffee, rubber, oil palm estates.
+
+
+
+
+
+🌶️ Main Types of Chilli (based on use & traits)
+1. By Pungency (spiciness)
+
+Hot / Spicy varieties → Very pungent, used for heat.
+Example: Guntur Chilli (Andhra Pradesh), Bird’s Eye (Naga / Bhut Jolokia).
+
+Mild / Low pungent varieties → Less spicy, more for color & taste.
+Example: Kashmiri Chilli, Byadgi Chilli.
+
+2. By Color & Appearance
+
+Red chillies → Dried and powdered (e.g., Kashmiri, Guntur).
+
+Green chillies → Used fresh (e.g., Jwala, Hari Mirch).
+
+Yellow / Orange chillies (rare, mostly hybrid ornamental).
+
+Purple / Black chillies (ornamental & some hybrid).
+
+3. By Shape & Size
+
+Long chillies (e.g., Byadgi, Jwala).
+
+Short, small chillies (e.g., Bird’s Eye, Thai chilli).
+
+Round chillies (e.g., Kanthari, Cherry pepper).
+
+4. Famous Indian Commercial Varieties
+
+Guntur (Andhra Pradesh) – very pungent, deep red.
+
+Byadgi (Karnataka) – wrinkled, deep red, less spicy, more color.
+
+Kashmiri (J&K, Himachal) – bright red, mild pungency, mostly for color.
+
+Jwala (Gujarat) – long, slender, pungent.
+
+Kanthari (Kerala) – small, extremely hot, used in Kerala cuisine.
+
+Dhani (North-East India) – small, very pungent, deep red.
+
+Bhut Jolokia / Ghost pepper (Assam, Nagaland, Manipur) – one of the world’s hottest chillies.
+
+
+
+
+
+
+🌾 Major Commercial Agricultural Products
+1. Cereal & Grain Crops
+
+Rice
+
+Wheat
+
+Maize (corn)
+
+Barley
+
+Sorghum
+
+2. Cash Crops
+
+Cotton
+
+Sugarcane
+
+Tobacco
+
+Jute
+
+Indigo
+
+3. Oilseed Crops
+
+Groundnut (peanut)
+
+Mustard
+
+Sunflower
+
+Soybean
+
+Sesame
+
+4. Commercial Horticulture
+
+Fruits → Mango, Banana, Apple, Grapes, Citrus
+
+Vegetables → Tomato, Potato, Onion, Chili, Cabbage
+
+Flowers → Rose, Marigold, Jasmine, Orchid
+
+5. Plantation Crops
+
+Tea
+
+Coffee
+
+Rubber
+
+Coconut
+
+Cocoa
+
+Oil palm
+
+6. Commercial Livestock & Animal Products
+
+Dairy (milk, butter, cheese)
+
+Poultry (chicken, eggs)
+
+Meat (beef, goat, pig)
+
+Wool (sheep)
+
+Silk (sericulture)
+
+Honey (apiculture)
+
+7. Forestry & Allied
+
+Timber (teak, eucalyptus)
+
+Medicinal plants (neem, tulsi, aloe vera, ashwagandha)
+
+Bamboo
+
+
+
+
+
+
+
+
+🌱 Types of Organic Pesticides (with Examples)
+1. Botanical Pesticides (plant-based) 🌿
+
+Made from plants with natural insecticidal properties.
+
+Neem oil / Neem seed extract → controls aphids, whiteflies, caterpillars.
+
+Pyrethrum (from Chrysanthemum flowers) → fast-acting insecticide.
+
+Rotenone (from Derris roots) → used against beetles, caterpillars (limited use).
+
+Essential oils (clove, eucalyptus, citronella, garlic, pepper spray) → repel insects naturally.
+
+2. Microbial Pesticides (biological) 🦠
+
+Use living organisms or their by-products.
+
+Bacillus thuringiensis (Bt) → bacteria that kills caterpillars & larvae.
+
+Trichoderma spp. → fungi that suppress plant fungal diseases.
+
+Nuclear Polyhedrosis Virus (NPV) → controls specific caterpillars (like Helicoverpa).
+
+Beauveria bassiana → fungus effective against whiteflies, aphids, beetles.
+
+3. Mineral-based Pesticides ⛏️
+
+Naturally occurring minerals used in farming.
+
+Sulphur dust → controls mites and fungal diseases (powdery mildew).
+
+Copper compounds (Bordeaux mixture) → fungicide for grapes, potatoes.
+
+Diatomaceous earth → damages insect exoskeletons, kills crawling pests.
+
+Kaolin clay → forms a film on leaves, deterring insects.
+
+4. Animal-derived Pesticides 🐌
+
+Products from animals that act as repellents or insecticides.
+
+Fish oil sprays → against soft-bodied insects.
+
+Casein (milk proteins) → sometimes used for fungal protection.
+
+5. Homemade / Natural Mixes 🏡
+
+Used by farmers in organic & traditional farming.
+
+Garlic-ginger-chili spray → repels caterpillars, aphids.
+
+Soap solution (potash/soft soap) → dissolves insect cuticle, controls aphids, mealybugs.
+
+Buttermilk spray → controls fungal infections.
+
+
+
+
+
+
+
+🌾 Footer Content Ideas for Agriculture Website
+
+About Section
+
+Short line like: "Promoting sustainable agriculture and farmer-friendly practices."
+
+Quick Links
+
+Home
+
+About Us
+
+Products / Crops
+
+Services
+
+Contact
+
+Contact Info
+
+📍 Address (optional / general location)
+
+📞 Phone number
+
+📧 Email
+
+Social Media Links
+
+Icons for Facebook, Instagram, LinkedIn, YouTube (if needed).
+
+Legal Info
+
+Privacy Policy
+
+Terms & Conditions
+
+Newsletter Signup (optional)
+
+"Subscribe for latest agri updates."
+
+Copyright Line
+
+© 2025 Your Agri Company. All Rights Reserved.
+
+
+
+

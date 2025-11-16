@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BMW PAGE</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    .complet {
+      height: 100vh;
+      width: 100vw;
+      background-image: url("https://tse3.mm.bing.net/th/id/OIP.N0FZ6DQoij1Q5ZS0I1XLggHaEK?pid=Api&P=0&h=180");
+      background-size: cover;
+    }
+
+    .BAR1 {
+      height: 10vh;
+      width: 100vw;
+      align-items: center;
+      display: flex;
+      justify-content: space-around;
+      color: aliceblue;
+    }
+
+
+    /* button discover now */
+
+
+    /* .scovernow{
+      height: 40px;
+      width: 150px;
+      background-color: rgb(57, 136, 118);
+      position:fixed;
+      bottom: 20%;
+      color: white;
+      le
+      
+    } */
+
+    .barright {
+      align-items: center;
+      display: flex;
+      justify-content: space-around;
+      gap: 20px;
+      list-style-type: none;
+    }
+
+    .logo {
+      border: none;
+    }
+
+    .barleft {
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      gap: 29px;
+      list-style-type: none;
+      margin-left: 25%;
+    }
+
+    .barleft i {
+      font-size: 15px;
+    }
+
+    .findyour {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin-top: 40px;
+      font-family: Georgia, 'Times New Roman', Times, serif;
+    }
+
+    .cars1 {
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      margin-top: 70px;
+      font-size: 40px;
+      list-style-type: none;
+      margin-left: 40px;
+      margin-right: 40px;
+    }
+
+    .cars2 {
+      display: flex;
+      justify-content: space-around;
+      list-style-type: none;
+      align-items: center;
+      margin-left: 50px;
+      margin-right: 40px;
+      margin-top: 40px;
+    }
+
+    .bookatestdrive {
+      align-items: center;
+      margin-left: 30px;
+    }
+
+    .buttons1 {
+      display: flex;
+      justify-content: space-around;
+      list-style-type: none;
+      align-items: center;
+      margin-top: 30px;
+      margin-left: 53px;
+      margin-right: 40px;
+      background-color: white;
+    }
+
+    .image3 {
+      position: relative;
+      margin: 0;     /* removed margin-top to avoid gap */
+      padding: 0;
+    }
+
+    .image3 img {
+      height: 80vh;
+      width: 100%;
+      margin-top: 30px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .thenew {
+      font-size: 25px;
+      position: absolute;
+      top: 15%;
+      left: 7%;
+      color: white;
+    }
+
+    .two {
+      color: white;
+      font-size: 200px;
+      position: absolute;
+      top: 20%;
+      left: 9%;
+    }
+
+    .leavebor {
+      color: white;
+      font-size: 20px;
+      position: absolute;
+      top: 55%;
+      left: 7%;
+    }
+
+    .skipboring {
+      font-size: 20px;
+      position: absolute;
+      top: 65%;
+      left: 8%;
+      width: 200px;
+      height: 55px;
+      background-color: rgb(68, 68, 192);
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+
+    .image4 {
+      position: relative;
+      margin: 0;   /* no space */
+      padding: 0;
+    }
+
+    .image4 img {
+      width: 100%;
+      height: 70vh;
+      margin-top: 30px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .image4 p {
+      font-size: 20px;
+      position: absolute;
+      top: 30%;
+      left: 10%;
+      color: black;
+    }
+
+    .image4 h1 {
+      position: absolute;
+      top: 40%;
+      left: 10%;
+      font-size: 150px;
+      color: black;
+    }
+    .image4 button{
+        position: absolute;
+        top:75%;
+        right: 77%;
+        width: 200px;
+        height: 50px;
+        font-size: 20px;
+        color: aliceblue;
+        background-color: rgb(7, 7, 10);
+    }
+    .imagr5 img{
+         height: 70vh;
+         width: 100vw;
+         margin-top: 30px;
+    }
+    .imagr5 p{
+        font-size: 40px;
+    }
+    .imagr5 .the{
+        /* position: relative; */
+        left: 10%;
+        color: black;
+    }
+    .imagr5 h1{
+        font-size: 180px;
+        position: absolute;
+        font-style: italic;
+        top: 2400px;
+        left: 8%;
+    }
+    .imagr5 .long{
+        position: absolute;
+        top: 2600px;
+        left: 8.5%;
+    }
+    .imagr5 BUtton{
+        height: 40px;
+        width: 230px;
+        position: absolute;
+        top: 2700px;
+        left: 9%;
+        font-size: 20px;
+        color: aliceblue;
+        background-color: rgb(7, 7, 9);
+    }
+    .image6 img{
+        margin-top: 35px;
+        height: 60vh;
+        width: 50vw;
+        margin-left: 6%;
+        object-fit: cover;
+    }
+    .image6 .bso{
+        font-size: 35px;
+        position: absolute;
+        top: 3000px;
+        left: 60%;
+    }
+    .image6 .thbr{
+        font-size: 20px;
+        position: absolute;
+        top: 3070px;
+        left: 60%;
+    }
+    .image6 .knowmore6{
+        position: absolute;
+        top: 3170px;
+        left: 60%;
+    }
+    .staysingup ul{
+        height: 10vh;
+        width: 100vw;
+        border: 0.5px solid black;
+        display: flex;
+        justify-content: space-around;
+        /* margin-left: 8%; */
+        margin-right: 15%;
+        margin-top: 50px;
+        /* font-size: 20px; */
+        gap: 40px;
+
+        list-style-type: none;
+        
+
+    }
+    .staysingup img{
+        height: 80px;
+        width: 80px;
+        position: absolute;
+        left: 8%;
+        background-color: aliceblue;
+    }
+    .sptdwtl{
+        position: relative;
+        right: 20%;
+        margin-top: 30px;
+    }
+
+
+
+
+
+
+     /* tablestarts from here  */
+
+
+
+
+
+     footer {
+        margin-top: 20px;
+        display: flex;
+        justify-content: space-around;
+        list-style-type: none;
+     }
+     footer .three123{
+        list-style-type: none;
+        font-size: 30px; 
+        margin-bottom: 25px; 
+     }
+
+     footer ul li {
+         margin-bottom: 20px;
+     }
+     .Models{
+      margin-right: 20%;
+     }
+     footer .eabbbb{
+      list-style-type: none;
+      position:relative;
+      bottom: 130px;
+      right: 2.9%;
+     }
+     .ExperienceBMW{
+      font-size: 30px;
+      margin-bottom: 35px;
+     }
+     .cbnpbfbb{
+      list-style-type: none;
+      position:relative;
+      bottom: 90px;
+      right: 9%;
+     }
+     .ChooseBuy{
+      font-size: 30px;
+      margin-bottom: 35px;
+     }
+     .BMWElectricCars{
+      font-size: 30px;
+      margin-bottom: 35px;
+     }
+     .bbbbbbmw{
+      list-style-type: none;
+      position: relative;
+      right: 12%;
+     }
+     .fiylt{
+      font-size: 25px;
+      display: flex;
+      justify-content: center;
+      gap: 13px;
+      position: absolute;
+      right: 9%;
+      top: 4200px;
+      list-style-type: none;
+
+     }
+     .bclpccontact{
+      margin-bottom: 20px;
+      border: 0.3px solid ;
+      height: 10vh;
+      width: 100vw;
+      list-style-type: none;
+      display: flex;
+      gap: 50px;
+      background-color: aliceblue;
+      /* margin-left: 10%; */
+      /* justify-content: space-around; */
+      align-items: center;
+     }
+     .Copyrightbmwag2025{
+      margin-left: 6%;
+     }
+     li:hover {
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.callas button i{
+  /* position: fixed;
+  right: 80%; */
+  font-size: 200px;
+
+
+}
+
+  </style>
+</head>
+<body>
+
+  <article class="complet">
+    <main class="BAR1">
+      <ul class="barright">
+        <li class="logo">logo</li>
+        <li>All Models</li>
+        <li>Electric</li>
+        <li>Visit Online Shop</li>
+        <li>More BMW</li>
+      </ul>
+      <!-- <button class="scovernow">Discover now</button> -->
+      <ul class="barleft">
+        <li><i class="fa-solid fa-circle-user"></i></li>
+        <li><i class="fa-solid fa-cart-plus"></i></li>
+        <li><i class="fa-solid fa-heart"></i></li>
+        <li><i class="fa-solid fa-location-dot"></i></li>
+      </ul>
+    </main>
+  </article>
+
+  <!-- FIND YOUR BMW -->
+  <span>
+    <h1 class="findyour"><p>FIND YOUR BMW.</p></h1>
+    <ol class="cars1">
+      <li><i class="fa-solid fa-car"></i></li>
+      <li><i class="fa-solid fa-car-side"></i></li>
+      <li><i class="fa-solid fa-car-on"></i></li>
+    </ol>
+    <ol class="cars2">
+      <li>Find a new car.</li>
+      <li class="bookatestdrive">Book a Test Drive.</li>
+      <li>Build Your own Car.</li>
+    </ol>
+    <ol class="buttons1">
+      <li><button style="width: 100px;height: 40px;border: 0.5px solid black;background-color: white;">Search now</button></li>
+      <li><button style="width: 180px;height: 40px;border: 0.5px solid black;background-color: white;">Request a test drive</button></li>
+      <li><button style="width: 130px;height: 40px;border: 0.5px solid black;background-color: white;">Configure & price</button></li>
+    </ol>
+  </span>
+
+  <!-- IMAGE 3 Section -->
+  <div class="image3">
+    <img src="https://cdn.pixabay.com/photo/2022/03/02/15/19/wheel-7043351_1280.jpg" alt="bmw wheel">
+    <p class="thenew">T H E __N E W</p>
+    <h1 class="two">2</h1>
+    <h2 class="leavebor">LEAVE BORING BEHIND.</h2>
+    <button class="skipboring">Skip Boring</button>
+  </div>
+
+  <!-- IMAGE 4 Section -->
+  <div class="image4">
+    <img src="https://cdn.pixabay.com/photo/2017/11/19/23/25/bmw-2964072_1280.jpg" alt="BMW X3">
+    <p>T H E __ A L L - N E W</p>
+    <h1>X3</h1>
+    <button>Discover now</button>
+  </div>
+  <div class="imagr5">
+    <img src="https://cdn.pixabay.com/photo/2016/02/22/20/22/bmw-1216469_1280.jpg" alt="">
+    <p class="the" style="position: absolute;top: 2370px;">THE</p>
+    <h1>iX1</h1>
+    <p class="long">LONG WHEEL BASE <br> DOMINATE EVERYDAY. WAY.</p>
+    <BUtton>Know more</BUtton>
+  </div>
+  <div class="image6">
+    <img src="https://cdn.pixabay.com/photo/2023/07/29/16/42/car-8157299_1280.jpg" alt="">
+    <div><p class="bso">BMW Special Offers.</p>
+    <p class="thbr">Monthly EMI starting Rs.38422*/Month.Check Out <br>similar BMW Finance <br>offers available across the BMW range.</p>
+    <h3 class="knowmore6">Know More <i class="fa-solid fa-angle-right"></i></h3>
+    </div>
+  </div>
+  <div class="staysingup">
+    <ul>
+        <li></li>
+        <li  class="sptdwtl">Stay up to date with the latest news from BMW</li>
+        <li style="position: relative;margin-top: 30px;right: 3%;">Sign up <i class="fa-solid fa-angle-right"></i></li>
+    </ul>
+  </div>
+  <!-- tablestarts from here -->
+   <footer class="cam">
+    <ul style="list-style-type: none;">
+
+        <li class="three123">Contact & Info</li>
+        <!-- <h1>Contact & Info</h1> -->
+        <li>Customer support</li>
+        <li>Online Genius (FAQ)</li>
+        <li>Accident Support</li>
+        <li>Request for Offer</li>
+    </ul>
+    <ul style="list-style-type: none;">
+         <li class="three123">Assistance & Services</li>
+        <!-- <h1>Assistance & Services</h1> -->
+        <li>Book a Service Appointment</li>
+        <li>MY BMW App</li>
+        <li>Connected Drive</li>
+        <li>Warranties</li>
+        <li>Remote Software Upgrades</li>
+    </ul>
+    <ul class="Models" style="list-style-type: none;">
+        <li class="three123">Models</li>
+        <!-- <h1>Models</h1> -->
+        <li>BMW X series</li>
+        <li>BMW 7 series</li>
+        <li>BMW 5 series</li>
+        <li>BMW 3 series</li>
+        <li>BMW 2 series</li>
+        <li>BMW M series</li>
+        <li>BMW Concept Cars</li>
+        <li>BMW Protection Vehicles</li>
+        <li>GKL Cars</li>
+    </ul>
+   </footer>
+   <footer class="ecbmw">
+    <ul class="eabbbb">
+      <li class="ExperienceBMW">Experience BMW</li>
+      <li>About us</li>
+      <li>BMW careers</li>
+      <li>BMW.com</li>
+      <li>BMW Group</li>
+      <li>BMW Chennai Plant</li>
+    </ul>
+    <ul class="cbnpbfbb">
+      <li class="ChooseBuy">Choose & Buy</li>
+      <li>Build your Own</li>
+      <li>New Cars Search</li>
+      <li>Pre-Book and Exclusive Editions</li>
+      <li>BMW Financial Services</li>
+      <li>Finance & Leasing</li>
+      <li>BMW Offers</li>
+      <li>Book a Test Drive</li>
+    </ul>
+    <ul class="bbbbbbmw">
+      <li class="BMWElectricCars">BMW Electric Cars</li>
+      <li>BMW Electric Vehicles</li>
+    </ul>
+   </footer>
+   <div>
+    <ul class="fiylt">
+      <li><i class="fa-brands fa-facebook"></i></li>
+      <li><i class="fa-brands fa-instagram"></i></li>
+      <li><i class="fa-brands fa-youtube"></i></li>
+      <li><i class="fa-brands fa-linkedin"></i></li>
+      <li><i class="fa-brands fa-square-x-twitter"></i></li>
+    </ul>
+   </div>
+   <div class="">
+    <ul class="bclpccontact">
+      <li class="Copyrightbmwag2025">Copyright © BMW AG 2025</li>
+      <li>Legal Disclaimer/Imprint</li>
+      <li>Privacy Policy</li>
+      <li>Cookie Policy</li>
+      <li>Contact Us</li>
+    </ul>
+   </div>
+
+<div>   <button class="callas" style="position: sticky;left: 89%; top:10%;"><i class="fa-solid fa-phone-volume"></i></button></div>
+</body>
+</html>

@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        *{
+            margin: 0px;
+            padding: 0%;
+            box-sizing: border-box;
+            background-color:black;
+        }
+        .topline{
+            height: 4vh;
+            width: 100vw;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            color: white;
+            background-color:rgb(27, 15, 38);
+        }
+        .F1LOGORaceSeries{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: absolute;
+            left: 3%;
+            list-style-type: none;
+            gap: 20px;
+        }
+        .AuthentCSSTORE{
+            display: flex;
+            justify-content: space-around;
+            gap: 20px;
+            list-style-type: none;
+            position: absolute;
+            right: 3%;
+            margin-right:2% ;
+            align-items: center;
+        }
+        .topsecond{
+            height: 10vh;
+            width: 100vw;
+            color: white;
+            background-image: url("https://i.pinimg.com/originals/b4/64/67/b4646718705da69f750c0a02261d3282.jpg");
+            /* background: url("stripe_pattern.png") repeat-x #0d0d12; */
+            display: flex;
+            justify-content: space-around;
+            list-style-type: none;
+            align-items: center;
+        
+        }
+        li{
+            list-style-type: none;
+        }
+        /* li:hover{
+            text-decoration: underline;
+        } */
+        .topthiredd{
+            background-color: black;
+            color: rgb(255, 255, 255);
+            height: 6vh;
+            width: 100vw;
+            display: flex;
+            /* justify-content: space-around; */
+            align-items: center;
+        }
+        .topthiredd1{
+            margin-left: 30px;
+
+        }
+        .topthiredd2{
+            display: flex;
+            justify-content: space-around;
+            position: absolute;
+            right: 3%;
+            gap: 15px;
+            
+        }
+        .firstimage img{
+            width: 100vw;
+            height: 4ovh;
+            margin-top: 30px;
+            border: 2px solid rgb(211, 30, 30);
+            background-color: black;
+            object-fit: cover;
+            /* position: relative; */
+            margin-right:230px;
+            margin-left:230px ;
+        }
+
+        section{
+            display: none;
+
+            position: absolute;
+        }
+
+        .drive{
+            position: relative;
+        }
+
+        .drive:hover section{
+            display: block;
+
+        }
+
+        
+
+    </style>
+</head>
+<body>
+    <div class="topline">
+        <ul class="F1LOGORaceSeries">
+            
+            <li>F1LOGO</li>
+            <li>Race Series<i class="fa-solid fa-angle-right"></i></li>
+       </ul>
+        <ul class="AuthentCSSTORE">
+            <li>AuthentCS</li>
+            <li>STORE</li>
+            <li>TICKETS</li>
+            <li>HOSPITALITY</li>
+            <li>EXPERIENCES</li>
+            <li>F1TV</li>
+            <li>SIGN IN</li>
+            <li >Subscribe</li>
+        </ul>
+        
+    </div>
+    <div>
+    <ol class="topsecond">
+            <li>f1logo</li>
+            <li>Schedule<i class="fa-solid fa-angle-down"></i></li>
+            <li>Result<i class="fa-solid fa-angle-down"></i></li>
+            <li>News<i class="fa-solid fa-angle-down"></i></li>
+            <li class="drive">Drivers<i class="fa-solid fa-angle-down"></i>
+
+                <section>
+                    dropdown list
+                </section>
+            
+            
+            
+            </li>
+            <li>Team<i class="fa-solid fa-angle-down"></i></li>
+            <li>Fantasy & Gaming<i class="fa-solid fa-angle-down"></i></li>
+            <li style="margin-right: 18%;">F1 Member's Area</li>
+        </ol>
+    </div> 
+    <div class="topthiredd">
+        <ul class="topthiredd1">
+        <li><p>R17 | 19-21 sep</p>Azerbaijan<i class="fa-solid fa-angle-right"></i></li>
+        </ul>
+        <ul class="topthiredd2">
+            <li>tag</li>
+            <li><h5>.MYTIME</h5><p>track time</p></li>
+            <li><h5>18:07</h5><p>16:39</p></li>
+            <li>clock</li>
+        </ul>
+    </div>
+    <div class="firstimage">
+        <img src="https://tpc.googlesyndication.com/simgad/1726944565612399699" border="0"  alt="" class="img_ad">
+
+    </div>
+        
+</body>
+</html>
